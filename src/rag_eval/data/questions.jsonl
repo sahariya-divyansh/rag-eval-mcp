@@ -1,0 +1,56 @@
+{"id": "q01", "question": "How many days of paid annual leave do full-time employees get?", "answers": ["24 days"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q02", "question": "What are the core working hours?", "answers": ["10:00 to 15:00"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q03", "question": "How many days per week can employees work remotely?", "answers": ["3 days per week"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q04", "question": "Which days is everyone expected to be in the office?", "answers": ["Tuesdays and Thursdays"], "source": "employee-handbook.md", "type": "paraphrase"}
+{"id": "q05", "question": "How much is the home office allowance?", "answers": ["$500"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q06", "question": "How many unused leave days can be carried over into the next year?", "answers": ["5 unused days"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q07", "question": "By what date must carried-over leave days be used?", "answers": ["March 31"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q08", "question": "How many paid sick days do employees have per year?", "answers": ["10 days"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q09", "question": "When do I need a doctor's note for being sick?", "answers": ["3 consecutive days"], "source": "employee-handbook.md", "type": "paraphrase"}
+{"id": "q10", "question": "How long is parental leave for the primary caregiver?", "answers": ["20 weeks"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q11", "question": "How long is parental leave for the secondary caregiver?", "answers": ["6 weeks"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q12", "question": "What can I spend on food per day during a business trip?", "answers": ["$60"], "source": "employee-handbook.md", "type": "paraphrase"}
+{"id": "q13", "question": "Within how many days of a purchase must expenses be submitted?", "answers": ["30 days"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q14", "question": "How often are laptops replaced?", "answers": ["every 3 years"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q15", "question": "How is approved overtime compensated?", "answers": ["time off in lieu"], "source": "employee-handbook.md", "type": "fact"}
+{"id": "q16", "question": "I want to work from Spain for two months. Who has to approve that?", "answers": ["People team"], "source": "employee-handbook.md", "type": "paraphrase"}
+{"id": "q17", "question": "What is the maximum flight time of the Falcon X2?", "answers": ["38 minutes"], "source": "falcon-x2-manual.md", "type": "list"}
+{"id": "q18", "question": "How long does it take to fully charge the battery?", "answers": ["70 minutes"], "source": "falcon-x2-manual.md", "type": "fact"}
+{"id": "q19", "question": "What does a solid red LED mean?", "answers": ["IMU or compass error"], "source": "falcon-x2-manual.md", "type": "table"}
+{"id": "q20", "question": "What does a blinking yellow light on the drone mean?", "answers": ["Low battery"], "source": "falcon-x2-manual.md", "type": "table"}
+{"id": "q21", "question": "At what battery level does the drone fly home on its own?", "answers": ["20%"], "source": "falcon-x2-manual.md", "type": "list"}
+{"id": "q22", "question": "What is the default return altitude?", "answers": ["60 m"], "source": "falcon-x2-manual.md", "type": "fact"}
+{"id": "q23", "question": "How heavy is the Falcon X2?", "answers": ["895 g"], "source": "falcon-x2-manual.md", "type": "paraphrase"}
+{"id": "q24", "question": "How strong can the wind be for the drone to still fly safely?", "answers": ["12 m/s"], "source": "falcon-x2-manual.md", "type": "paraphrase"}
+{"id": "q25", "question": "Is obstacle avoidance active in Sport mode?", "answers": ["disabled"], "source": "falcon-x2-manual.md", "type": "list"}
+{"id": "q26", "question": "How long is the Falcon X2 warranty?", "answers": ["2-year"], "source": "falcon-x2-manual.md", "type": "fact"}
+{"id": "q27", "question": "After how many charge cycles should a battery be replaced?", "answers": ["300 charge cycles"], "source": "falcon-x2-manual.md", "type": "fact"}
+{"id": "q28", "question": "What should I do if a firmware update fails?", "answers": ["recovery mode"], "source": "falcon-x2-manual.md", "type": "fact"}
+{"id": "q29", "question": "In what temperature range can the drone operate?", "answers": ["-10 °C to 40 °C"], "source": "falcon-x2-manual.md", "type": "list"}
+{"id": "q30", "question": "What is the minimum password length?", "answers": ["14 characters"], "source": "security-policy.md", "type": "paraphrase"}
+{"id": "q31", "question": "Can I use SMS codes as a second factor?", "answers": ["not accepted"], "source": "security-policy.md", "type": "fact"}
+{"id": "q32", "question": "How quickly do I have to report a lost laptop?", "answers": ["within 1 hour"], "source": "security-policy.md", "type": "paraphrase"}
+{"id": "q33", "question": "What are the four data classification levels?", "answers": ["Public", "Internal", "Confidential", "Restricted"], "source": "security-policy.md", "type": "multi", "match": "all"}
+{"id": "q34", "question": "How often do managers review their team's access?", "answers": ["every quarter"], "source": "security-policy.md", "type": "fact"}
+{"id": "q35", "question": "After how many days without a login is an account disabled?", "answers": ["90 days"], "source": "security-policy.md", "type": "fact"}
+{"id": "q36", "question": "Within how many days must operating system security updates be installed?", "answers": ["14 days"], "source": "security-policy.md", "type": "fact"}
+{"id": "q37", "question": "How often does the Security team run phishing simulations?", "answers": ["every month"], "source": "security-policy.md", "type": "paraphrase"}
+{"id": "q38", "question": "What is the response time for a SEV1 incident?", "answers": ["15 minutes"], "source": "oncall-runbook.md", "type": "table"}
+{"id": "q39", "question": "When does an on-call shift start?", "answers": ["Monday at 10:00"], "source": "oncall-runbook.md", "type": "fact"}
+{"id": "q40", "question": "How much is the weekly on-call allowance?", "answers": ["$300"], "source": "oncall-runbook.md", "type": "fact"}
+{"id": "q41", "question": "Within how many days must a postmortem be written?", "answers": ["5 business days"], "source": "oncall-runbook.md", "type": "fact"}
+{"id": "q42", "question": "What happens if the primary on-call engineer does not acknowledge a page?", "answers": ["escalated to the secondary"], "source": "oncall-runbook.md", "type": "fact"}
+{"id": "q43", "question": "Can we deploy to production on a Friday afternoon?", "answers": ["after 14:00"], "source": "oncall-runbook.md", "type": "paraphrase"}
+{"id": "q44", "question": "When are salaries paid?", "answers": ["last business day"], "source": "onboarding-faq.md", "type": "fact"}
+{"id": "q45", "question": "How big is the yearly learning budget?", "answers": ["$1,500"], "source": "onboarding-faq.md", "type": "fact"}
+{"id": "q46", "question": "How long is the probation period?", "answers": ["6 months"], "source": "onboarding-faq.md", "type": "fact"}
+{"id": "q47", "question": "What is the IT helpdesk phone extension?", "answers": ["4357"], "source": "onboarding-faq.md", "type": "fact"}
+{"id": "q48", "question": "Up to what percentage does the company match pension contributions?", "answers": ["5%"], "source": "onboarding-faq.md", "type": "fact"}
+{"id": "q49", "question": "Can I bring my dog to work?", "answers": ["Fridays"], "source": "onboarding-faq.md", "type": "paraphrase"}
+{"id": "q50", "question": "In which months do performance reviews happen?", "answers": ["April and October"], "source": "onboarding-faq.md", "type": "fact"}
+{"id": "q51", "question": "Who is the CEO of Kestrel Dynamics?", "answers": [], "source": null, "type": "unanswerable"}
+{"id": "q52", "question": "What is the company's stock price?", "answers": [], "source": null, "type": "unanswerable"}
+{"id": "q53", "question": "How many employees does Kestrel Dynamics have?", "answers": [], "source": null, "type": "unanswerable"}
+{"id": "q54", "question": "Does the Falcon X2 record video in 8K?", "answers": [], "source": null, "type": "unanswerable"}
+{"id": "q55", "question": "What is the office dress code?", "answers": [], "source": null, "type": "unanswerable"}
+{"id": "q56", "question": "How much does the Falcon X2 cost?", "answers": [], "source": null, "type": "unanswerable"}
